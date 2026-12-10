@@ -3,7 +3,9 @@ numpy
 matplotlib
 seaborn
 scikit-learn
-nbconvert
-ipykernel
+SQLAlchemy
+psycopg2-binary
 python-dotenv
+ipykernel
+nbconvert
 setuptools<81
