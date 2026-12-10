@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R-squared
+Training Mean Baseline,0.3726,0.4577,-0.009
+Linear Regression,0.3107,0.4004,0.2277
+Decision Tree,0.4032,0.4934,-0.1726
